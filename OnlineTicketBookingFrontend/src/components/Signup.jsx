@@ -18,7 +18,7 @@ const Signup = () => {
       setPassword("");
       navigate("/login");
     } catch {
-      alert("Failed to Sign Up, try again.");
+      alert("Failed to Sign, try again.");
     }
   };
 
